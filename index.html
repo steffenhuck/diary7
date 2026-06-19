@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Diary, Part VII</title>
+<script data-goatcounter="https://steffenhuck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ground: #f2ec00;        /* deeply saturated hazard / neon yellow */
+    --ink: #1e4d1f;           /* deep toxic green — body */
+    --ink-bright: #15561a;    /* title — deep, legible, a touch distinct from body */
+    --measure: 36rem;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+    line-height: 1.72;
+    padding: 5rem 1.4rem 7rem;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page { max-width: var(--measure); margin: 0 auto; }
+
+  /* ---- Title block ---- */
+  .title {
+    font-weight: 800;
+    font-size: clamp(2.5rem, 8.5vw, 3.7rem);
+    line-height: 1.05;
+    letter-spacing: 0.005em;
+    color: var(--ink-bright);
+    margin: 0 0 0.4rem;
+  }
+  .byline {
+    font-weight: 600;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--ink);
+    margin: 0 0 3.2rem;
+  }
+
+  /* ---- Date line ---- */
+  .date {
+    font-weight: 700;
+    margin: 0 0 1.8rem;
+  }
+
+  /* ---- Diary paragraphs ---- */
+  .entry p {
+    margin: 0 0 1.6rem;
+  }
+  .entry p:last-of-type { margin-bottom: 0; }
+
+  /* short, isolated lines (the two-beat near the end) tighten up */
+  .entry p.beat { margin-bottom: 1.1rem; }
+
+  /* the closing word flares brightest */
+  .flare { color: var(--ink-bright); font-weight: 800; }
+
+  /* ---- Footer ---- */
+  .colophon {
+    margin-top: 4.5rem;
+    padding-top: 1.7rem;
+    border-top: 2px solid var(--ink);
+    text-align: center;
+    font-size: 1rem;
+  }
+  .colophon a {
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .colophon a:hover, .colophon a:focus { color: var(--ink-bright); }
+
+  ::selection { background: var(--ink); color: var(--ground); }
+</style>
+</head>
+<body>
+  <main class="page">
+
+    <h1 class="title">The Diary,<br>Part VII</h1>
+    <p class="byline">The First Student</p>
+
+    <div class="entry">
+
+      <p class="date">Sunday, the—</p>
+
+      <p>I have neglected this diary for far too long. But it just wasn't easy to write. I mean, it's not like I don't have a conscience.</p>
+
+      <p>But I do have to admit: there was something very special about watching a person transforming into a cadaver. The soul vanishing… If this guy ever had one…</p>
+
+      <p>We struggled to decide who would do it. In the end, we held the knife together. And did it in one stroke guided by neither. Was it me, was it him? Was it both of us? Even I won't be able to tell. That was the beauty.</p>
+
+      <p>And now, now, now, we are finally off the hook. The Swiss authorities ruled it a suicide and — judging from a grander perspective — quite rightly so.</p>
+
+      <p>He wanted it. And we just fulfilled his desire.</p>
+
+      <p>In other news, we had again a new student, this time an utterly enchanting one — the one and only Sissi. She wants to ride Veritata. And so she shall.</p>
+
+      <p>N appears to like her as well. And I'm a little torn about whether this is good news or bad news. If she tries to drive a wedge between me and N, I might rent a room for her at the Beau-Rivage. I can see her already in the bathtub, fully clothed, like that German politician, with a little yellow ducky by her side.</p>
+
+      <p class="beat">That could be enjoyable.</p>
+
+      <p class="beat">If justified.</p>
+
+      <p>But, for now, I just hope we will be one big family. Her, him, me and N.</p>
+
+    </div>
+
+    <footer class="colophon">
+      <a href="https://steffenhuck.github.io/">steffen huck</a>
+    </footer>
+
+  </main>
+</body>
+</html>
